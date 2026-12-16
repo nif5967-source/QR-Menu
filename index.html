@@ -1,0 +1,43 @@
+<html lang="uz">
+<head><script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyDoners - AR Menyusi</title>
+    <!-- Model-viewer kutubxonasi -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-model-viewer/v3.4.0/model-viewer.min.js"></script>
+    <!-- Tashqi uslublar -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MyDoners</h1>
+        <p>Taomlarni tanlang va AR rejimida ko‘ring</p>
+    </header>
+
+    <main id="menu-container">
+        <!-- JS orqali menyu kartalari yuklanadi -->
+    </main>
+
+    <!-- AR Modal oynasi -->
+    <div id="ar-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeAr()">×</span>
+            <h3 id="modal-dish-title">Taom nomi</h3>
+            <model-viewer
+                id="ar-viewer"
+                src=""
+                ios-src=""
+                ar
+                ar-modes="webxr scene-viewer quick-look"
+                camera-controls
+                auto-rotate
+                shadow-intensity="1">
+            </model-viewer>
+            <p class="ar-hint">Telefon kamerangiz orqali taomni stol ustida ko‘ringa.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
