@@ -4,24 +4,24 @@ const dishes = [
         name: "Klassik Gamburger",
         price: "35 000 so‘m",
         image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80",
-        glbUrl: "https://modelviewer.dev/shared-assets/models/Astronaut.glb", // Bu yerga aniq .glb model manzilingizni qo'ying
-        usdzUrl: "https://modelviewer.dev/shared-assets/models/Astronaut.usdz"
+        glbUrl: "https://modelviewer.dev/shared-assets/models/burger.glb", // Bu yerga aniq .glb model manzilingizni qo'ying
+        usdzUrl: "https://modelviewer.dev/shared-assets/models/burger.usdz"
     },
     {
         id: "double-burger",
         name: "Dabl Burger",
         price: "45 000 so‘m",
         image: "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=500&q=80",
-        glbUrl: "https://modelviewer.dev/shared-assets/models/Astronaut.glb",
-        usdzUrl: "https://modelviewer.dev/shared-assets/models/Astronaut.usdz"
+        glbUrl: "https://modelviewer.dev/shared-assets/models/burger.glb",
+        usdzUrl: "https://modelviewer.dev/shared-assets/models/burger.usdz"
     },
     {
         id: "cheese-burger",
         name: "Chizburger",
         price: "38 000 so‘m",
         image: "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=500&q=80",
-        glbUrl: "https://modelviewer.dev/shared-assets/models/Astronaut.glb",
-        usdzUrl: "https://modelviewer.dev/shared-assets/models/Astronaut.usdz"
+        glbUrl: "https://modelviewer.dev/shared-assets/models/burger.glb",
+        usdzUrl: "https://modelviewer.dev/shared-assets/models/burger.usdz"
     }
 ];
 
